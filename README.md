@@ -1,23 +1,16 @@
 <h1 align="center">Hi 👋, I'm Thanos Doumas</h1>
-<h3 align="center">Enthusiastic Developer from Greece</h3>
+<h3 align="center">Enthusiastic Human person (?or not?) from Greece</h3>
 
-- 🔭 I’m currently working on **AI QA Engineer**
+- 🔭 I’m currently working on **24715875 projects with AI**
 
-- 🌱 I’m currently learning **PHP,JS**
+- 👯 I’m looking to collaborate on **anything related to AI**
 
-- 👯 I’m looking to collaborate on **Frontend-End / Back-End**
+- 📫 How to reach me **doumas@flownest.gr**
 
-- 🤝 I’m looking for help with **PHP/JS**
-
-- 💬 Ask me about **Bootstrap, CSS**
-
-- 📫 How to reach me **thanosdoumas555@gmail.com**
-
-- ⚡ Fun fact **I think that I have a secret love with coding...**
+- ⚡ Fun fact **I think that I have a secret love with overinformation of AI**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://dev.to/thanos_do" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="thanos_do" height="30" width="40" /></a>
 <a href="https://twitter.com/doumas_thanos" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="doumas_thanos" height="30" width="40" /></a>
 </p>
 
